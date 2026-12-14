@@ -21,9 +21,7 @@ This project develops simplified soil-water and precipitation isotope models for
 ## Repository Contents
 
 - `notebooks/` – Data processing, model development, analysis, and visualization.
-- `data/` – Input datasets, where sharing is permitted.
 - `models/` – Saved prediction models.
-- `figures/` – Model outputs and visualizations.
 - `report/` – Final project report.
 
 ## Software
